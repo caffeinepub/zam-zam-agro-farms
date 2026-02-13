@@ -1,0 +1,62 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-add-the-user-uploaded-logo-image-logo-png-to-the-site-s-static-assets-and-replace-the-current-generated-logo-usage-so-the-header-and-footer-display-the-uploaded-logo",
+      "featureTitle": "Add the user-uploaded logo image (Logo.png) to the site’s static assets and replace the current generated logo usage so the header and footer display the uploaded logo.",
+      "files": [
+        "frontend/src/components/SiteFooter.tsx",
+        "frontend/src/components/SiteHeader.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-photo-galleries-for-the-livestock-listings-in-the-offerings-section-sheep-and-goats-so-each-listing-shows-multiple-images-with-thumbnail-navigation-and-a-larger-preview-lightbox-experience",
+      "featureTitle": "Add photo galleries for the livestock listings in the Offerings section (Sheep and Goats) so each listing shows multiple images with thumbnail navigation and a larger preview/lightbox experience.",
+      "files": [
+        "frontend/src/components/LivestockGallery.tsx",
+        "frontend/src/components/sections/OfferingsSection.tsx",
+        "frontend/src/content/livestockGalleries.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-render-all-livestock-gallery-images-as-frontend-static-assets-and-reference-them-with-stable-public-paths-do-not-serve-these-images-from-the-motoko-backend",
+      "featureTitle": "Render all livestock gallery images as frontend static assets and reference them with stable public paths; do not serve these images from the Motoko backend.",
+      "files": [
+        "frontend/src/components/LivestockGallery.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

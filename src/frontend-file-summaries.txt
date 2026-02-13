@@ -1,0 +1,15 @@
+{
+  "frontend/src/index.css": "Global styles with earthy OKLCH color palette (olive green, warm sand, terracotta) for agricultural theme, custom font families (Inter/Merriweather), and animation utilities.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom fonts (Inter, Merriweather), earthy color tokens, soft shadows, and fade-in animations for the agricultural brand aesthetic.",
+  "frontend/src/App.tsx": "Root application component that renders the MarketingLayout wrapper.",
+  "frontend/src/components/MarketingLayout.tsx": "Main layout component composing the site header, hero, about, offerings, contact sections, and footer in a single-page scrollable structure.",
+  "frontend/src/components/SiteHeader.tsx": "Sticky header with uploaded Logo.png, brand name, desktop navigation menu, and mobile sheet menu with smooth scroll navigation to page sections.",
+  "frontend/src/components/SiteFooter.tsx": "Footer with uploaded Logo.png, brand info, quick links, social media icons, copyright notice, and Caffeine.ai attribution with UTM tracking.",
+  "frontend/src/components/sections/HeroSection.tsx": "Hero section with background image, gradient overlay, headline about sheep & goat trading, and CTA buttons to contact and offerings sections.",
+  "frontend/src/components/sections/AboutSection.tsx": "About section presenting Zam Zam Agro Farms' values (quality, ethics, network, expertise) in a four-card grid layout.",
+  "frontend/src/components/sections/OfferingsSection.tsx": "Offerings section displaying sheep and goat livestock with photo galleries, feature lists, trading services, and quote request CTA.",
+  "frontend/src/components/sections/ContactSection.tsx": "Contact section with contact details cards (phone, email, location) and embedded inquiry form in a responsive grid layout.",
+  "frontend/src/components/InquiryForm.tsx": "Client-side inquiry form with name, email, phone, and message fields that displays success confirmation state without page reload.",
+  "frontend/src/content/livestockGalleries.ts": "Defines sheep and goat gallery image lists with static public paths and alt text for use in the offerings section.",
+  "frontend/src/components/LivestockGallery.tsx": "Reusable gallery component with thumbnail selector, main preview, and lightbox modal featuring next/previous navigation, close control, and graceful image error fallbacks."
+}

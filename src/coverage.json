@@ -1,0 +1,89 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-13T17:09:18.784Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 3,
+    "implemented": 3,
+    "items": [
+      {
+        "id": "REQ-7",
+        "summary": "Add the user-uploaded logo image (Logo.png) to the site’s static assets and replace the current generated logo usage so the header and footer display the uploaded logo.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/assets/Logo.png",
+          "frontend/src/components/SiteHeader.tsx",
+          "frontend/src/components/SiteFooter.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/SiteHeader.tsx",
+          "frontend/src/components/SiteFooter.tsx"
+        ]
+      },
+      {
+        "id": "REQ-8",
+        "summary": "Add photo galleries for the livestock listings in the Offerings section (Sheep and Goats) so each listing shows multiple images with thumbnail navigation and a larger preview/lightbox experience.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/LivestockGallery.tsx",
+          "frontend/src/content/livestockGalleries.ts",
+          "frontend/src/components/sections/OfferingsSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/LivestockGallery.tsx",
+          "frontend/src/content/livestockGalleries.ts",
+          "frontend/src/components/sections/OfferingsSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-9",
+        "summary": "Render all livestock gallery images as frontend static assets and reference them with stable public paths; do not serve these images from the Motoko backend.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/assets/generated/sheep-photo-1.dim_1200x800.png",
+          "frontend/public/assets/generated/sheep-photo-2.dim_1200x800.png",
+          "frontend/public/assets/generated/sheep-photo-3.dim_1200x800.png",
+          "frontend/public/assets/generated/goat-photo-1.dim_1200x800.png",
+          "frontend/public/assets/generated/goat-photo-2.dim_1200x800.png",
+          "frontend/public/assets/generated/goat-photo-3.dim_1200x800.png",
+          "frontend/src/components/LivestockGallery.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/public/assets/generated/sheep-photo-1.dim_1200x800.png",
+          "frontend/public/assets/generated/sheep-photo-2.dim_1200x800.png",
+          "frontend/public/assets/generated/sheep-photo-3.dim_1200x800.png",
+          "frontend/public/assets/generated/goat-photo-1.dim_1200x800.png",
+          "frontend/public/assets/generated/goat-photo-2.dim_1200x800.png",
+          "frontend/public/assets/generated/goat-photo-3.dim_1200x800.png",
+          "frontend/src/components/LivestockGallery.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/public/assets/generated/goat-photo-1.dim_1200x800.png",
+    "frontend/public/assets/generated/goat-photo-2.dim_1200x800.png",
+    "frontend/public/assets/generated/goat-photo-3.dim_1200x800.png",
+    "frontend/public/assets/generated/sheep-photo-1.dim_1200x800.png",
+    "frontend/public/assets/generated/sheep-photo-2.dim_1200x800.png",
+    "frontend/public/assets/generated/sheep-photo-3.dim_1200x800.png",
+    "frontend/src/components/LivestockGallery.tsx",
+    "frontend/src/components/SiteFooter.tsx",
+    "frontend/src/components/SiteHeader.tsx",
+    "frontend/src/components/sections/OfferingsSection.tsx",
+    "frontend/src/content/livestockGalleries.ts",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

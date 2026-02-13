@@ -1,2 +1,3 @@
-# zam-zam-agro-farms
-Exported from Caffeine project: Zam Zam Agro Farms
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

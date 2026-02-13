@@ -1,0 +1,44 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-13T17:09:18.781Z",
+  "summary": "Implemented a reusable LivestockGallery component and wired it into the Offerings section for Sheep and Goats, and updated header/footer to reference /assets/Logo.png. However, the diff summary does not show the required static image assets (Logo.png and the six livestock photos) being added to the frontend public assets, and some lightbox acceptance criteria cannot be fully verified due to truncation.",
+  "missing_requirements": [
+    {
+      "id": "REQ-7",
+      "requirement": "Add the user-uploaded logo image (Logo.png) to the site’s static assets (served by the frontend) and replace the current generated logo usage so the header and footer display the uploaded logo.",
+      "reason": "Header and footer were updated to reference \"/assets/Logo.png\", but the diff summary does not include adding the actual Logo.png file to frontend static assets, so the requirement that the uploaded file is added as a static asset is not evidenced.",
+      "evidence": [
+        "frontend/src/components/SiteHeader.tsx",
+        "frontend/src/components/SiteFooter.tsx"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "requirement": "Clicking/tapping the main image opens a larger preview (modal/lightbox) with next/previous navigation and a clear close control.",
+      "reason": "The gallery component includes a Dialog lightbox structure and imports icons for close/next/previous, but the file is truncated mid-lightbox implementation, so next/previous navigation and a clear close control cannot be confirmed from the provided diff summary alone.",
+      "evidence": [
+        "frontend/src/components/LivestockGallery.tsx (truncated)"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "requirement": "All livestock gallery images are present in the frontend’s public assets and referenced via stable static URLs (not served from the backend).",
+      "reason": "The galleries reference static paths (e.g., \"/assets/generated/sheep-photo-1.dim_1200x800.png\"), but the diff summary does not show the six required image files being added to the frontend public/static assets, so presence of the assets cannot be verified.",
+      "evidence": [
+        "frontend/src/content/livestockGalleries.ts"
+      ]
+    }
+  ],
+  "hallucinated_features": [],
+  "confidence": 0.62,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/src/components/LivestockGallery.tsx",
+    "frontend/src/components/SiteFooter.tsx",
+    "frontend/src/components/SiteHeader.tsx",
+    "frontend/src/components/sections/OfferingsSection.tsx",
+    "frontend/src/content/livestockGalleries.ts",
+    "project_state.json"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Website project for Zam Zam Agro Farms focused on sheep & goat trading.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Sheep photo 1, natural farm setting (sheep-photo-1.dim_1200x800.png)\n- Sheep photo 2, different angle/scene (sheep-photo-2.dim_1200x800.png)\n- Sheep photo 3, different angle/scene (sheep-photo-3.dim_1200x800.png)\n- Goat photo 1, natural farm setting (goat-photo-1.dim_1200x800.png)\n- Goat photo 2, different angle/scene (goat-photo-2.dim_1200x800.png)\n- Goat photo 3, different angle/scene (goat-photo-3.dim_1200x800.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-responsive-multi-section-marketing-website-for-zam-zam-agro-farms-that-clearly-communicates-the-business-focus-sheep-and-goat-trading",
+      "title": "Create a responsive multi-section marketing website for “Zam Zam Agro Farms” that clearly communicates the business focus: sheep and goat trading.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-core-site-information-architecture-with-navigation-and-sections-pages-home-about-services-offerings-and-contact",
+      "title": "Implement core site information architecture with navigation and sections/pages: Home, About, Services/Offerings, and Contact.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-clear-offerings-presentation-for-sheep-and-goats-that-includes-at-minimum-what-is-traded-typical-buyer-seller-services-and-an-inquiry-call-to-action",
+      "title": "Add a clear “Offerings” presentation for sheep and goats that includes at minimum: what is traded, typical buyer/seller services, and an inquiry call-to-action.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-contact-section-with-structured-contact-details-and-a-simple-inquiry-form-ui-the-form-submission-should-be-handled-client-side-no-external-email-sms-integrations-and-provide-a-clear-success-state-e-g-thanks-we-ll-get-back-to-you",
+      "title": "Add a Contact section with structured contact details and a simple inquiry form UI. The form submission should be handled client-side (no external email/SMS integrations) and provide a clear success state (e.g., “Thanks, we’ll get back to you”).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-coherent-distinctive-visual-theme-appropriate-for-an-agricultural-livestock-trading-brand-avoid-blue-purple-define-and-use-a-consistent-palette-typography-spacing-and-component-styling-across-the-site",
+      "title": "Apply a coherent, distinctive visual theme appropriate for an agricultural livestock-trading brand (avoid blue/purple). Define and use a consistent palette, typography, spacing, and component styling across the site.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-and-include-custom-static-brand-imagery-logo-hero-banner-simple-livestock-illustrations-and-render-them-from-frontend-static-assets-do-not-serve-images-from-the-backend",
+      "title": "Generate and include custom static brand imagery (logo + hero banner + simple livestock illustrations) and render them from frontend static assets (do not serve images from the backend).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-user-uploaded-logo-image-logo-png-to-the-site-s-static-assets-and-replace-the-current-generated-logo-usage-so-the-header-and-footer-display-the-uploaded-logo",
+      "title": "Add the user-uploaded logo image (Logo.png) to the site’s static assets and replace the current generated logo usage so the header and footer display the uploaded logo.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-photo-galleries-for-the-livestock-listings-in-the-offerings-section-sheep-and-goats-so-each-listing-shows-multiple-images-with-thumbnail-navigation-and-a-larger-preview-lightbox-experience",
+      "title": "Add photo galleries for the livestock listings in the Offerings section (Sheep and Goats) so each listing shows multiple images with thumbnail navigation and a larger preview/lightbox experience.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-all-livestock-gallery-images-as-frontend-static-assets-and-reference-them-with-stable-public-paths-do-not-serve-these-images-from-the-motoko-backend",
+      "title": "Render all livestock gallery images as frontend static assets and reference them with stable public paths; do not serve these images from the Motoko backend.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a website for Zam Zam Agro Farms (sheep & goat trading).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add brand logo to the website (Zam Zam Agro Farms).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Add photo galleries for the livestock listings.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Zam Zam Agro Farms",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

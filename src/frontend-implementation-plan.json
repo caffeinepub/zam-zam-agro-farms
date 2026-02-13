@@ -1,0 +1,107 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add static logo asset and livestock photo galleries",
+  "requirements": [
+    {
+      "id": "REQ-7",
+      "summary": "Add uploaded Logo.png as a frontend static asset and update header/footer to use it with responsive sizing/alignment.",
+      "acceptanceCriteria": [
+        "The uploaded image file is added to the frontend as a static asset (served directly by the frontend, not from the backend).",
+        "The site header logo uses Logo.png and remains correctly sized/aligned on mobile and desktop.",
+        "The site footer brand logo uses Logo.png and remains correctly sized/aligned on mobile and desktop.",
+        "Existing navigation and layout behavior in the header/footer continues to work as before."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/Logo.png",
+          "operation": "create",
+          "description": "Add the uploaded logo image to the frontend public static assets so it is served directly by the frontend."
+        },
+        {
+          "path": "frontend/src/components/SiteHeader.tsx",
+          "operation": "modify",
+          "description": "Replace the current generated logo reference with the static asset at /assets/Logo.png and adjust responsive sizing/alignment to preserve the existing header layout and navigation behavior."
+        },
+        {
+          "path": "frontend/src/components/SiteFooter.tsx",
+          "operation": "modify",
+          "description": "Replace the current generated logo reference with the static asset at /assets/Logo.png and adjust responsive sizing/alignment to preserve the existing footer layout and links behavior."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Add responsive photo galleries for Sheep and Goats listings with thumbnails, main preview, and lightbox modal navigation.",
+      "acceptanceCriteria": [
+        "In the Offerings section, the Sheep listing displays a gallery of multiple sheep photos and the Goats listing displays a gallery of multiple goat photos.",
+        "Each gallery supports selecting images via thumbnails (or equivalent UI) and updates the main preview accordingly.",
+        "Clicking/tapping the main image opens a larger preview (modal/lightbox) with next/previous navigation and a clear close control.",
+        "Galleries are responsive and usable on mobile (touch-friendly) and desktop.",
+        "If images fail to load, the UI shows a graceful fallback state without breaking the page layout."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/LivestockGallery.tsx",
+          "operation": "create",
+          "description": "Create a reusable gallery component that renders a main preview, thumbnail selector, and a lightbox/modal with next/previous navigation, close control, and graceful image-load error fallbacks. Use existing shadcn-ui primitives only if already present in the project (do not modify any files under frontend/src/components/ui). Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/content/livestockGalleries.ts",
+          "operation": "create",
+          "description": "Define the Sheep and Goats gallery image lists (static public paths), alt text, and any per-gallery metadata used by the Offerings section."
+        },
+        {
+          "path": "frontend/src/components/sections/OfferingsSection.tsx",
+          "operation": "modify",
+          "description": "Replace the single Sheep and Goats listing images with the LivestockGallery component instances wired to the new static image lists; ensure touch-friendly thumbnails, responsive layout, and lightbox behavior are usable on mobile and desktop. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Ensure all livestock gallery images are frontend static assets referenced by stable public paths (no backend image hosting).",
+      "acceptanceCriteria": [
+        "All gallery images are present in the frontend’s public assets and are referenced via static URLs.",
+        "No backend endpoints or Motoko code are introduced for image hosting or retrieval."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/sheep-photo-1.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add generated Sheep gallery image as a frontend public static asset (stable path)."
+        },
+        {
+          "path": "frontend/public/assets/generated/sheep-photo-2.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add generated Sheep gallery image as a frontend public static asset (stable path)."
+        },
+        {
+          "path": "frontend/public/assets/generated/sheep-photo-3.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add generated Sheep gallery image as a frontend public static asset (stable path)."
+        },
+        {
+          "path": "frontend/public/assets/generated/goat-photo-1.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add generated Goat gallery image as a frontend public static asset (stable path)."
+        },
+        {
+          "path": "frontend/public/assets/generated/goat-photo-2.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add generated Goat gallery image as a frontend public static asset (stable path)."
+        },
+        {
+          "path": "frontend/public/assets/generated/goat-photo-3.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add generated Goat gallery image as a frontend public static asset (stable path)."
+        },
+        {
+          "path": "frontend/src/components/LivestockGallery.tsx",
+          "operation": "modify",
+          "description": "Ensure the gallery uses only stable frontend static image URLs (e.g., /assets/generated/*.png) and includes an error/fallback rendering path when an image fails to load; do not introduce any backend calls for images. Verify the component's usage instructions before implementing."
+        }
+      ]
+    }
+  ]
+}

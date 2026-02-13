@@ -1,0 +1,94 @@
+{
+  "kind": "build_request",
+  "title": "Add uploaded logo and photo galleries for livestock listings",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-7",
+      "text": "Add the user-uploaded logo image (Logo.png) to the site’s static assets and replace the current generated logo usage so the header and footer display the uploaded logo.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ],
+        "quotes": [
+          "add logo, photo galleries for the livestock listings"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The uploaded image file is added to the frontend as a static asset (served directly by the frontend, not from the backend).",
+        "The site header logo uses Logo.png and remains correctly sized/aligned on mobile and desktop.",
+        "The site footer brand logo uses Logo.png and remains correctly sized/aligned on mobile and desktop.",
+        "Existing navigation and layout behavior in the header/footer continues to work as before."
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Add photo galleries for the livestock listings in the Offerings section (Sheep and Goats) so each listing shows multiple images with thumbnail navigation and a larger preview/lightbox experience.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ],
+        "quotes": [
+          "add logo, photo galleries for the livestock listings"
+        ]
+      },
+      "acceptanceCriteria": [
+        "In the Offerings section, the Sheep listing displays a gallery of multiple sheep photos and the Goats listing displays a gallery of multiple goat photos.",
+        "Each gallery supports selecting images via thumbnails (or equivalent UI) and updates the main preview accordingly.",
+        "Clicking/tapping the main image opens a larger preview (modal/lightbox) with next/previous navigation and a clear close control.",
+        "Galleries are responsive and usable on mobile (touch-friendly) and desktop.",
+        "If images fail to load, the UI shows a graceful fallback state without breaking the page layout."
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Render all livestock gallery images as frontend static assets and reference them with stable public paths; do not serve these images from the Motoko backend.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ],
+        "quotes": [
+          "photo galleries for the livestock listings"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All gallery images are present in the frontend’s public assets and are referenced via static URLs.",
+        "No backend endpoints or Motoko code are introduced for image hosting or retrieval."
+      ]
+    }
+  ],
+  "constraints": [
+    "Respect the existing single-actor backend architecture; no new backend services.",
+    "Do not modify files under frontend/src/components/ui or any other immutablePaths; compose existing UI components instead.",
+    "No external integrations (CDNs, third-party gallery services, or image hosting)."
+  ],
+  "nonGoals": [
+    "Building a full inventory management system (CRUD listings, admin panel, backend persistence).",
+    "Adding real-time chat or messaging for inquiries.",
+    "Implementing external image upload for end-users."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Sheep photo 1, natural farm setting (sheep-photo-1.dim_1200x800.png)",
+      "Sheep photo 2, different angle/scene (sheep-photo-2.dim_1200x800.png)",
+      "Sheep photo 3, different angle/scene (sheep-photo-3.dim_1200x800.png)",
+      "Goat photo 1, natural farm setting (goat-photo-1.dim_1200x800.png)",
+      "Goat photo 2, different angle/scene (goat-photo-2.dim_1200x800.png)",
+      "Goat photo 3, different angle/scene (goat-photo-3.dim_1200x800.png)"
+    ],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}
